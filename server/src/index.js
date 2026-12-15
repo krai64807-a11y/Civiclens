@@ -19,6 +19,7 @@ const dir = path.dirname(fileURLToPath(import.meta.url));
 
 const allowedOrigins = [
   'http://localhost:5173',
+  'https://civicfronted.vercel.app',
   'https://civicfronted-ib58dd9rg-realistics.vercel.app',
   'https://civicfronted-2gel4voqq-realistics.vercel.app'
 ];
